@@ -13,7 +13,7 @@
 
 *Turning creative ideas into reality.*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:19122d,100:8b0000&height=3&section=header" width="100%"/>
+
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/shahriaraljihad)
 
