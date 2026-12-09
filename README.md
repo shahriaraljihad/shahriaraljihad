@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="shahriar_github_banner.png" width="100%">
+</div>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:8B0000,100:FF0000&height=200&section=header&text=SHAHRIAR%20AL%20JIHAD&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Creative%20Developer%20%7C%20Video%20Editor&descAlignY=60&descSize=16" width="100%" />
