@@ -21,14 +21,6 @@
 
 ---
 
-## 👨‍💻 About Me
-
-- 👋 Hi, I'm **Shahriar Al Jihad**.
-- 🇧🇩 Based in Bangladesh.
-- 🎬 Passionate about Video Editing.
-- 💻 Interested in Development & Technology.
-- 🚀 Exploring AI and creative digital projects.
-- 👑 Building ideas into reality.
 
 ---
 
