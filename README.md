@@ -7,8 +7,8 @@
 
 <div align="center">
 
+### SHAHRIAR AL JIHAD
 
-#Shahriar Al Jihad
 ### 👑 Creative Developer | Video Editor | Entrepreneur
 
 *Turning creative ideas into reality.*
