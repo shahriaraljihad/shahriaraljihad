@@ -96,6 +96,8 @@ Check out my repositories:
 
 **Stay Creative. Keep Building.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b0000,50:19122d,100:080808&height=110&section=footer" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,50:007BFF,100:00D4FF&height=150&section=footer&animation=fadeIn" width="100%"/>
+
 
 </div>
