@@ -81,7 +81,7 @@ Check out my repositories:
 <hr>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shahriaraljihad&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  
 </p>
 
 <p align="center">
