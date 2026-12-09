@@ -1,7 +1,7 @@
 
 <div align="center">
 <div align="center">
-  <img src="./profile.webp" width="220" alt="Shahriar">
+
 </div>
 <img src="./profile.webp" width="190" alt="Shahriar Al Jihad" />
 
