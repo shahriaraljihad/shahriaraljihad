@@ -1,9 +1,17 @@
 
 <div align="center">
+
+<div align="center">
+  <img src="./banner.webp" width="100%" alt="Shahriar Banner"/>
+</div>
+
 <div align="center">
 
+# SHAHRIAR AL JIHAD
+
+### Creative Developer | Video Editor | Entrepreneur
+
 </div>
-<img src="./profile.webp" width="190" alt="Shahriar Al Jihad" />
 
 # SHAHRIAR AL JIHAD
 
