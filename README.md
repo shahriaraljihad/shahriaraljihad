@@ -51,6 +51,33 @@
 
 Check out my repositories:
 
+
+<table>
+  <tr>
+    <td width="75">
+      <img src="https://img.icons8.com/fluency/96/keyboard.png" width="65">
+    </td>
+    <td>
+      <h3>Pixel Keyboard</h3>
+      <sub>Modern Android Keyboard App</sub><br>
+      <sub>Fast, smooth and customizable keyboard experience.</sub>
+    </td>
+    <td align="right">
+      <img src="https://img.shields.io/badge/NEW-00C853?style=for-the-badge">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3">
+      <hr>
+      <code>v1.0.0</code> &nbsp; <code>APK</code> &nbsp; <code>2.64 MB</code>
+      <br><br>
+      <a href="https://github.com/shahriaraljihad/PixelKeyboard-v1/releases/download/v1.0.0/PixelKeyboard.apk">
+        <img src="https://img.shields.io/badge/↓_Download_APK-FFFFFF?style=for-the-badge&logo=android&logoColor=black&labelColor=FFFFFF&color=FFFFFF">
+      </a>
+    </td>
+  </tr>
+</table>
+
 [![Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/shahriaraljihad?tab=repositories)
 
 ---
