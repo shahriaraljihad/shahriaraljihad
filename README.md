@@ -76,21 +76,17 @@ Check out my repositories:
 
 ---
 
-## 📊 GitHub Statistics
+<hr>
+<h2 align="center">📊 GitHub Statistics</h2>
+<hr>
 
-<div align="center">
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shahriaraljihad&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</p>
 
-<img width="90%" src="https://github-readme-stats.vercel.app/api?username=shahriaraljihad&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF3333&icon_color=FF3333" />
-
-<img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahriaraljihad&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=shahriaraljihad&theme=tokyonight&hide_border=true&background=0D1117&ring=FF3333&fire=FF3333" />
-
-</div>
-
----
-
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shahriaraljihad/shahriaraljihad/output/github-snake-dark.svg" alt="Contribution Snake" />
+</p>
 
 ### 👑 Thanks for Visiting!
 
