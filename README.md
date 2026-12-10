@@ -100,13 +100,11 @@ Check out my repositories:
   <a href="https://www.linkedin.com/in/shahriar-al-jihad-804319369/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/shahriaraljihad/shahriaraljihad/main/cat-run.svg" alt="Pixel cat running" width="100%" />
-</p> 
+
 **Stay Creative. Keep Building.**
 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,50:007BFF,100:00D4FF&height=150&section=footer&animation=fadeIn" width="100%"/>
-
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shahriaraljihad/shahriaraljihad/main/cat-run.svg" alt="Pixel cat running" width="100%" />
+</p>
 </div>
