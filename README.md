@@ -101,9 +101,8 @@ Check out my repositories:
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shahriaraljihad&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-</p>
-
+  <img src="https://raw.githubusercontent.com/shahriaraljihad/shahriaraljihad/main/cat-run.svg" alt="Pixel cat running" width="100%" />
+</p> 
 **Stay Creative. Keep Building.**
 
 
