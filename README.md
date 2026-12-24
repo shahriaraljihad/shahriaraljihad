@@ -92,6 +92,8 @@ Check out my repositories:
   <img src="https://raw.githubusercontent.com/shahriaraljihad/shahriaraljihad/output/github-snake-dark.svg" alt="Contribution Snake" />
 </p>
 
+![Profile Views](https://komarev.com/ghpvc/?username=shahriaraljihad)
+
 ### 👑 Thanks for Visiting!
 
 <p align="center">
